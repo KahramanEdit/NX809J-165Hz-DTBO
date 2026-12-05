@@ -13,7 +13,8 @@
 <p><b>⚠️ DISCLAIMER:</b><br>
 Modifying system partitions voids your warranty. A bad DTBO flash will cause a bootloop. You MUST have TWRP installed and a full backup of your stock dtbo_b before proceeding. Proceed at your own risk.</p>
 
-**Other devices:** Video evidence shows it also works on RedMagic Astra. However, based on user feedback and further testing, the display pipeline appears to lock at 144Hz—meaning the effect may be purely visual/cosmetic rather than a true functional change.
+> [!NOTE]
+> Based on feedback from other RedMagic 11 Pro users and further testing, the display pipeline appears to only output at 144Hz—meaning the effect may be purely visual/cosmetic.
 
 <hr>
 
