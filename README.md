@@ -92,7 +92,7 @@ Measured on device (stock firmware `REDMAGIC/NX809J-UN/NX809J:16/BQ2A.250705.001
 <p>Settings used during testing. Per-game behaviour varies (see Notes below).</p>
 
 <p align="center">
-  <img src="Screenshot_20261018_151959.jpg" width="300" alt="Target List Settings"><br>
+  <img src="Screenshot_20261018_151959.jpg" width="300" alt="Target List Settings (WARNING: YOU DON'T NEED THE SPOOF APPLICATION FOR THE FPS COUNTER IN THE NEW VERSION :))"><br>
   <em>Target List settings – ensure these options are selected.</em><br><br>
 
   <img src="Screenshot_PUBG MOBILE_20261018_152418.jpg" width="300" alt="FPS Boost Settings 1"><br>
