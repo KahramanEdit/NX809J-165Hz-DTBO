@@ -89,7 +89,7 @@ Measured on device (stock firmware `REDMAGIC/NX809J-UN/NX809J:16/BQ2A.250705.001
 
 <h2>🎯 Optional: Target List & FPS Boost Settings (PUBG Mobile)</h2>
 
-<p>Settings used during testing. Per-game behaviour varies (see Notes below) (Meanwhile, you no longer need to install the lposed module that spoofs the FPS counter.).</p>
+<p>Settings used during testing. Per-game behaviour varies (see Notes below) (Meanwhile, you no longer need to install the lposed module that spoofs the FPS counter.)(I'm talking about the one in this photo)⤵️.</p>
 
 <p align="center">
   <img src="Screenshot_20261018_151959.jpg" width="300" alt="Target List Settings"><br>
@@ -97,7 +97,7 @@ Measured on device (stock firmware `REDMAGIC/NX809J-UN/NX809J:16/BQ2A.250705.001
 
   <img src="Screenshot_PUBG MOBILE_20261018_152418.jpg" width="300" alt="FPS Boost Settings 1"><br>
   <img src="Screenshot_PUBG MOBILE_20261018_152432.jpg" width="300" alt="FPS Boost Settings 2"><br>
-  <em>FPS Boost settings – apply these exact configurations for maximum frame rate.</em>
+  <em>FPS Boost settings – apply these exact configurations for maximum frame rate (I strongly recommend that you install this.).</em>
 </p>
 
 </div>
